@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "donutstats",
+  "version": "${version}",
+  "name": "DonutStats",
+  "description": "Stats HUD and dashboard: blocks mined, items sold, teleports, profit/loss graphs.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.donutstats.DonutStatsMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
